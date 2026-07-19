@@ -1,0 +1,21 @@
+{
+  "name": "prompt-builder-jules",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host --port 3000",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "jules": "jules remote new --repo .",
+    "deploy":"vite build && ./p2g.sh"
+  },
+  "dependencies": {
+    "preact": "^10.22.0",
+    "@preact/signals": "^1.2.3"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.8.0",
+    "vite": "^5.0.0"
+  }
+}
